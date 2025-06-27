@@ -16,3 +16,8 @@ Stay tuned for things.
 | Link to Wiki from GUI | ☒ | ☐ | ☐ | Will implement prior to v1.0 |
 | Custom clean plugin output on GUI launch | ☐ | ☐ | ☐ | Considering implement prior to v1.0 | 
 | Include version number in GUI | ☒ | ☐ | ☐ | Will implement prior to v1.0 |
+| Add option to launch `wine uninstaller` to install/uninstall plugins with GUI | ☐ | ☐ | ☐ | |
+| Add option to launch `winecfg` to change wine settings with GUI | ☐ | ☐ | ☐ | |
+| Add option that will install/open winetricks as an optional feature | ☐ | ☐ | ☐ | |
+| Make an app icon | ☐ | ☐ | ☐ | |
+| Make AudioTools able to be pinned to dock | ☐ | ☐ | ☐ | |
