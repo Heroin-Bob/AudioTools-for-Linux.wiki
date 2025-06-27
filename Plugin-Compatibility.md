@@ -8,11 +8,12 @@ Definitions:<br>
 
 <details>
 <summary><b>Sought after compatibilty...</b></summary>
-Below is a list of plugins that are popular but information on their compatibility is needed. If you have experience with any of these plugins, please reach out with the following information:<br>
+Below is a list of plugins that are popular but information on their compatibility is needed. If you have experience with any of these or any other unlisted plugins, please reach out with the following information (remember, incompatibility is just as useful info as full/minor compatibility):<br>
 <i>What distro did you use? What DAW did you use? What version of WINE did you use? Was there any additional setup needed and how did you obtain it? How compatible is it? If there are graphical issues can they be bypassed using No UI mode in Reaper?</i><br><br>
 - JST Howard Benson Vocals<br>
 - Melodyne<br>
-- Kontakt
+- Kontakt + Kontakt Libraries
+
 </details>
 <br>
 
@@ -26,4 +27,5 @@ Below is a list of plugins that are popular but information on their compatibili
 | <a href="https://theperfectdrums.com/">Naughty Seal Perfect Drums</a> | ✅ | N/A | Pop OS | 6.0 | Perfect Drums 2 was released and replaced PD 1. Then it was turned into <a href="https://www.dwdrums.com/software/">https://www.dwdrums.com/software/</a>. PD 1 may be forever unavailable for purchase as Naughty Seal no longer exists. |
 | <a href="https://valhalladsp.com/shop/reverb/valhalla-vintage-verb/">Valhalla VintageVerb</a> | ✅ | Paid | Pop OS | 6.0 | |
 | <a href="https://oeksound.com/plugins/soothe2/">Oeksound Soothe2</a> | ✅ | Paid | Pop OS | 6.0 | |
+| xfer Records Serum | ❌ | Paid | Pop OS | 6.0 | Graphics do not load properly, making the synth unsuable. No UI Mode is not practical due to the number of features |
 
