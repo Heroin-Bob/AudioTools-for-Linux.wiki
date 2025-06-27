@@ -20,7 +20,7 @@ Below is a list of plugins that are popular but information on their compatibili
 | ------------- | ------------- |---|---|---|---|
 | <a href="https://joeysturgistones.com/products/toneforge-menace">JST Toneforge Menace</a> | ✅ | Paid | Ubuntu/Pop OS | 6.0/9.0 | |
 | <a href="https://www.overloud.com/products/voice">Overloud Gem Voice</a> | ✅ | Paid | Ubuntu/Pop OS | 6.0/9.0 | |
-| <a href="https://www.waves.com/plugins/clarity-vx">Waves Clarity Vx/Vx Pro</a> | ⚠️ | Paid | Ubuntu/Pop OS | 6.0/9.0 | Plugin will load and function, but can encounter a graphical error that will crash the plugin. This can be avoided in No UI mode with no loss in functionality |
+| <a href="https://www.waves.com/plugins/clarity-vx">Waves Clarity Vx/Vx Pro</a> | ⚠️ | Paid | Pop OS | 6.0 | Plugin will load and function, but can encounter a graphical error that will crash the plugin. This can be avoided in No UI mode with no loss in functionality |
 | <a href="https://www.neuralampmodeler.com/">Neural Amp Modeler</a> | ✅ | Free | Ubuntu/Pop OS | 6.0 | |
 | <a href="https://www.antarestech.com/products/auto-tune/artist">Antares AutoTune Artist</a> | ⚠️ | Paid | Pop OS | 6.0 | UI is very slow and buggy to respond. Can sometimes cause your session to crash and prevent your session from opening again (can be saved by editing the session file in a text editor and removing the plugin from the session). Can be used in No UI Mode to avoid these issues. |
 | <a href="https://theperfectdrums.com/">Naughty Seal Perfect Drums</a> | ✅ | N/A | Pop OS | 6.0 | Perfect Drums 2 was released and replaced PD 1. Then it was turned into <a href="https://www.dwdrums.com/software/">https://www.dwdrums.com/software/</a>. PD 1 may be forever unavailable for purchase as Naughty Seal no longer exists. |
