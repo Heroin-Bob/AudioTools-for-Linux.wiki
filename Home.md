@@ -5,3 +5,14 @@ In the immortal words of The Infomaniac: Hello! ¡Hola! Willkommen! Bienvenue! K
 I'll be using this wiki to document changes to, and road mapping, AudioTools as well as documenting any troubleshooting steps I run in to for getting various Windows plugins working on Linux. In my experience most plugins can be sorted out, but it might take a little work.
 
 Stay tuned for things.
+
+# AudioTools v1.0 Roadmap
+
+| Feature | In Process | Complete | Released | Notes
+|---|---|---|---|---|
+| Upgraded UI using Avalonia | ☐ | ☐ | ☐ | |
+| Implement full yabridgectl quick actions | ☐ | ☐ | ☐ | |
+| Gather system data on launch to report to user for debugging | ☒ | ☐ | ☐ | |
+| Link to Wiki from GUI | ☒ | ☐ | ☐ | Will implement prior to v1.0 |
+| Custom clean plugin output on GUI launch | ☐ | ☐ | ☐ | Considering implement prior to v1.0 | 
+| Include version number in GUI | ☒ | ☐ | ☐ | Will implement prior to v1.0 |
