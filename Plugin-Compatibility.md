@@ -9,12 +9,12 @@ Definitions:<br>
 <details>
 <summary><b>Sought after compatibilty...</b></summary>
 Below is a list of plugins that are popular but information on their compatibility is needed. If you have experience with any of these plugins, please reach out with the following information:<br>
-<i>What distro did you use? What version of WINE did you use? Was there any additional setup needed and how did you obtain it? How compatible is it? If there are graphical issues can they be bypassed using No UI mode?</i>
-* JST Howard Benson Vocals
-* Melodyne
-* 
-
+<i>What distro did you use? What version of WINE did you use? Was there any additional setup needed and how did you obtain it? How compatible is it? If there are graphical issues can they be bypassed using No UI mode?</i><br><br>
+- JST Howard Benson Vocals<br>
+- Melodyne<br>
+- Kontakt
 </details>
+<br>
 
 | Plugin  | Compatibility | Free/Paid | Tested Distros | Tested WINE versions | Notes
 | ------------- | ------------- |---|---|---|---|
