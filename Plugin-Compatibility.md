@@ -27,5 +27,6 @@ Below is a list of plugins that are popular but information on their compatibili
 | <a href="https://theperfectdrums.com/">Naughty Seal Perfect Drums</a> | ✅ | N/A | Pop OS | 6.0 | Perfect Drums 2 was released and replaced PD 1. Then it was turned into <a href="https://www.dwdrums.com/software/">https://www.dwdrums.com/software/</a>. PD 1 may be forever unavailable for purchase as Naughty Seal no longer exists. |
 | <a href="https://valhalladsp.com/shop/reverb/valhalla-vintage-verb/">Valhalla VintageVerb</a> | ✅ | Paid | Pop OS | 6.0 | |
 | <a href="https://oeksound.com/plugins/soothe2/">Oeksound Soothe2</a> | ✅ | Paid | Pop OS | 6.0 | |
-| xfer Records Serum | ❌ | Paid | Pop OS | 6.0 | Graphics do not load properly or the plugin will fail to load at all, crashing the DAW|
+| xfer Records Serum | ❌ | Paid | Pop OS | 6.0 | Graphics do not load properly or the plugin will fail to load at all, crashing the DAW |
+| <a href="https://line6.com/helix/helixnative.html">Line 6 Helix Native</a> | ✅ | Paid | Ubuntu/Pop OS | 6.0/9.0 | May get a minor error as it relates to NTLM support in winbind. This can be resolved by running `sudo apt install --reinstall winbind` |
 
