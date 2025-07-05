@@ -12,10 +12,10 @@ Stay tuned for things.
 |---|---|---|---|---|
 | Upgraded UI using Avalonia | ☐ | ☐ | ☐ | |
 | Implement full yabridgectl quick actions | ☐ | ☐ | ☐ | |
-| Gather system data on launch to report to user for debugging | ☒ | ☒ | ☐ | |
-| Link to Wiki from GUI | ☒ | ☒ | ☐ | Will implement prior to v1.0 |
+| Gather system data on launch to report to user for debugging | ☒ | ☒ | ☒ | Released v0.92 |
+| Link to Wiki from GUI | ☒ | ☒ | ☒ | Released v0.92 |
 | Custom clean plugin output on GUI launch | ☐ | ☐ | ☐ | Considering implement prior to v1.0 | 
-| Include version number in GUI | ☒ | ☒ | ☐ | Will implement prior to v1.0 |
+| Include version number in GUI | ☒ | ☒ | ☒ | Released v0.92 |
 | Add option to launch `wine uninstaller` to install/uninstall plugins with GUI | ☐ | ☐ | ☐ | |
 | Add option to launch `winecfg` to change wine settings with GUI | ☐ | ☐ | ☐ | |
 | Add option that will install/open winetricks as an optional feature | ☐ | ☐ | ☐ | |
