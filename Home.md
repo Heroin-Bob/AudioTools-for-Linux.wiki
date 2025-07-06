@@ -21,4 +21,4 @@ Stay tuned for things.
 | Add option that will install/open winetricks as an optional feature | ☐ | ☐ | ☐ | |
 | Make an app icon | ☐ | ☐ | ☐ | |
 | Make AudioTools able to be pinned to dock | ☐ | ☐ | ☐ | |
-| Check for updates | ☐ | ☐ | ☐ | Considering implement prior to v1.0 |
+| Check for updates | ☒ | ☐ | ☐ | Considering implement prior to v1.0 |
