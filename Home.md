@@ -19,6 +19,6 @@ Stay tuned for things.
 | Add option to launch `wine uninstaller` to install/uninstall plugins with GUI | ☒ | ☒ | ☒ | Released v0.93 |
 | Add option to launch `winecfg` to change wine settings with GUI | ☒ | ☒ | ☒ | Released v0.93 |
 | Add option that will install/open winetricks as an optional feature | ☒ | ☒ | ☒ | Released v0.93 |
-| Make an app icon | ☐ | ☐ | ☐ | |
-| Make AudioTools able to be pinned to dock | ☐ | ☐ | ☐ | |
+| Make an app icon | ☒ | ☐ | ☐ | Will release prior to v1.0 |
+| Make AudioTools able to be pinned to dock | ☐ | ☐ | ☐ | Will release prior to v1.0 |
 | Check for updates | ☒ | ☒ | ☒ | Released v0.93 |
