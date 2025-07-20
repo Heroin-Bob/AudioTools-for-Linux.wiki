@@ -11,7 +11,7 @@ Stay tuned for things.
 | Feature | In Process | Complete | Released | Notes
 |---|---|---|---|---|
 | Upgraded UI using Avalonia | ☐ | ☐ | ☐ | |
-| Implement full yabridgectl quick actions | ☒ | ☐ | ☐ | Will release prior to v1.0 |
+| Implement full yabridgectl quick actions | ☒ | ☒ | ☒ | Released v0.94 |
 | Gather system data on launch to report to user for debugging | ☒ | ☒ | ☒ | Released v0.92 |
 | Link to Wiki from GUI | ☒ | ☒ | ☒ | Released v0.92 |
 | Custom clean plugin output on GUI launch | ☐ | ☐ | ☐ | Considering implement prior to v1.0 | 
@@ -19,7 +19,7 @@ Stay tuned for things.
 | Add option to launch `wine uninstaller` to install/uninstall plugins with GUI | ☒ | ☒ | ☒ | Released v0.93 |
 | Add option to launch `winecfg` to change wine settings with GUI | ☒ | ☒ | ☒ | Released v0.93 |
 | Add option that will install/open winetricks as an optional feature | ☒ | ☒ | ☒ | Released v0.93 |
-| Make an app icon | ☒ | ☐ | ☐ | Will release prior to v1.0 |
-| Make AudioTools able to be pinned to dock | ☒ | ☐ | ☐ | Will release prior to v1.0 |
-| Move releases to a .deb package | ☒ | ☐ | ☐ | Will release prior to v1.0 |
+| Make an app icon | ☒ | ☒ | ☒ | Released v0.94 |
+| Make AudioTools able to be pinned to dock | ☒ | ☒ | ☒ | Released v0.94 |
+| Move releases to a .deb package | ☒ | ☒ | ☒ | Released v0.94 |
 | Check for updates | ☒ | ☒ | ☒ | Released v0.93 |
