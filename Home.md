@@ -10,7 +10,7 @@ Stay tuned for things.
 
 | Feature | In Process | Complete | Released | Notes
 |---|---|---|---|---|
-| Upgraded UI using Avalonia | ☐ | ☐ | ☐ | |
+| Upgraded UI using Avalonia | ☒ | ☐ | ☐ | |
 | Implement full yabridgectl quick actions | ☒ | ☒ | ☒ | Released v0.94 |
 | Gather system data on launch to report to user for debugging | ☒ | ☒ | ☒ | Released v0.92 |
 | Link to Wiki from GUI | ☒ | ☒ | ☒ | Released v0.92 |
